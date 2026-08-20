@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa Hàng Trực Tuyến - Giới Thiệu Sản Phẩm</title>
+    <style>
+        /* --- RESET & BASIC STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #4ca1af;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #4ca1af;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(135deg, #2c3e50, #4ca1af);
+            color: #fff;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* --- PRODUCTS SECTION --- */
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #4ca1af;
+            margin: 8px auto 0;
+            border-radius: 2px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* --- PRODUCT CARD --- */
+        .product-card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-title {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .product-description {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .product-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .product-price {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        .btn-buy {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+
+        .btn-buy:hover {
+            background-color: #4ca1af;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">MY STORE</div>
+            <ul class="nav-links">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#products">Sản phẩm</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Bộ Tập Trung Sản Phẩm Mới</h1>
+        <p>Khám phá các sản phẩm chất lượng cao với giá ưu đãi tốt nhất ngay hôm nay.</p>
+    </section>
+
+    <main class="container" id="products">
+        <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+        
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <img src="https://picsum.photos/400/300?random=1" alt="Tai nghe Bluetooth" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Tai Nghe Bluetooth Cao Cấp</h3>
+                    <p class="product-description">Âm thanh chất lượng cao, chống ồn chủ động, thời lượng pin lên đến 24 giờ liên tục.</p>
+                    <div class="product-bottom">
+                        <span class="product-price">1.250.000đ</span>
+                        <a href="#" class="btn-buy">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://picsum.photos/400/300?random=2" alt="Đồng hồ thông minh" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Đồng Hồ Thông Minh Sport</h3>
+                    <p class="product-description">Theo dõi nhịp tim, giấc ngủ, chống nước IP68 và tích hợp hơn 20 chế độ thể thao.</p>
+                    <div class="product-bottom">
+                        <span class="product-price">2.100.000đ</span>
+                        <a href="#" class="btn-buy">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://picsum.photos/400/300?random=3" alt="Bàn phím cơ" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Bàn Phím Cơ Không Dây</h3>
+                    <p class="product-description">Thiết kế gọn nhẹ, đèn LED RGB nhiều hiệu ứng, switch gõ êm ái và nhạy bén.</p>
+                    <div class="product-bottom">
+                        <span class="product-price">890.000đ</span>
+                        <a href="#" class="btn-buy">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://picsum.photos/400/300?random=4" alt="Balo chống nước" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Balo Laptop Chống Nước</h3>
+                    <p class="product-description">Chất liệu vải cao cấp chống thấm, nhiều ngăn tiện lợi, chứa vừa laptop 15.6 inch.</p>
+                    <div class="product-bottom">
+                        <span class="product-price">450.000đ</span>
+                        <a href="#" class="btn-buy">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 MY STORE. Tất cả quyền được bảo lưu.</p>
+        <p>Email: hotro@mystore.com | Hotline: 0900 123 456</p>
+    </footer>
+
+</body>
+</html>
